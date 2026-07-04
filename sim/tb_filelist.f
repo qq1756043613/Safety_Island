@@ -1,0 +1,10 @@
++incdir+../tb
++incdir+../tb/agent/si_axi_slave_agent
++incdir+../tb/agent/si_axi_master_agent
++incdir+../tb/env
++incdir+../tb/sequence
++incdir+../tb/fault_injection
++incdir+../tb/test
+../tb/si_interfaces.sv
+../tb/si_test_pkg.sv
+../tb/top_tb.sv

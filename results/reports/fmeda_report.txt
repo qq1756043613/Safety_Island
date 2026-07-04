@@ -1,0 +1,11 @@
+Safety Island FMEDA Summary
+===========================
+Single-point faults: 2
+Single-point detected/corrected: 2
+SPFM: 100.00%
+Latent faults: 1
+Latent detected/corrected: 1
+LFM: 100.00%
+Targets: SPFM >= 99%, LFM >= 90%
+
+Note: final metrics should be regenerated from the full VCS campaign.
